@@ -49,7 +49,7 @@ public class Europe {
      */
     public static PaysEU[] getPaysSortName() {
         for (int i = 0; i < PAYS.length; i++) {
-            for (int j = i + 1; j < PAYS.length - i; j++) {
+            for (int j = i + 1; j < PAYS.length; j++) {
                 if (PAYS[i].getName().compareTo(PAYS[j].getName()) > 0) {
                     PaysEU tempPays = PAYS[i];
                     PAYS[i] = PAYS[j];
@@ -67,7 +67,7 @@ public class Europe {
      */
     public static PaysEU[] getPaysSortCapital() {
         for (int i = 0; i < PAYS.length; i++) {
-            for (int j = i + 1; j < PAYS.length - i; j++) {
+            for (int j = i + 1; j < PAYS.length; j++) {
                 if (PAYS[i].getCapital().compareTo(PAYS[j].getCapital()) > 0) {
                     PaysEU tempPays = PAYS[i];
                     PAYS[i] = PAYS[j];
@@ -85,7 +85,7 @@ public class Europe {
      */
     public static PaysEU[] getPaysSortHabitant() {
         for (int i = 0; i < PAYS.length; i++) {
-            for (int j = i + 1; j < PAYS.length - i; j++) {
+            for (int j = i + 1; j < PAYS.length; j++) {
                 if (PAYS[i].getHabitant() > PAYS[j].getHabitant()) {
                     PaysEU tempPays = PAYS[i];
                     PAYS[i] = PAYS[j];
@@ -103,7 +103,7 @@ public class Europe {
      */
     public static PaysEU[] getPaysSortSuperficie() {
         for (int i = 0; i < PAYS.length; i++) {
-            for (int j = i + 1; j < PAYS.length - i; j++) {
+            for (int j = i + 1; j < PAYS.length; j++) {
                 if (PAYS[i].getSuperficie() > PAYS[j].getSuperficie()) {
                     PaysEU tempPays = PAYS[i];
                     PAYS[i] = PAYS[j];
@@ -121,7 +121,7 @@ public class Europe {
      */
     public static PaysEU[] getPaysSortDensite() {
         for (int i = 0; i < PAYS.length; i++) {
-            for (int j = i + 1; j < PAYS.length - i; j++) {
+            for (int j = i + 1; j < PAYS.length; j++) {
                 if (PAYS[i].getDensite() > PAYS[j].getDensite()) {
                     PaysEU tempPays = PAYS[i];
                     PAYS[i] = PAYS[j];
