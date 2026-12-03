@@ -192,7 +192,7 @@ public class Europe {
      */
     public static PaysEU[] getPaysSortYears() {
         for (int i = 0; i < PAYS.length; i++) {
-            for (int j = i + 1; j < PAYS.length - i; j++) {
+            for (int j = i + 1; j < PAYS.length; j++) {
                 if (PAYS[i].getAdhesionYear() > PAYS[j].getAdhesionYear()) {
                     PaysEU tempPays = PAYS[i];
                     PAYS[i] = PAYS[j];
